@@ -1,1 +1,16 @@
-DD
+Team Developer
+
+
+
+I have been assigned to be a Team Developer along side Christopher. During the course of this project, I will be helping develop appropriate code. I will be mainly pushing back code into the repository, to make sure the code works and looking for any errors that need fixing. The code will be following the designs from other members of the team who will be working in the Systems Analyst role. 
+
+The main focus will be working on the film project to create a system which will let the users interact with the system in various ways. The users will be able to review films, add different descriptions, and many other review features. The team will be meeting weekly, to look for any improvement and to find problems.
+
+
+Key Roles:
+Website Design
+Code Functionality
+
+
+
+
