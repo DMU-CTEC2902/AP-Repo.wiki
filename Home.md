@@ -2,4 +2,6 @@ Welcome to the AP-Repo wiki!
 
 We are currently developing a project that will allow users to review films. These reviews will be marked with a rating system out of ten, which will include a league table of films from best to worst. The system will also extend to information about actors and directors and give the users to opportunity to interact through comments on the website. This will of course come with moderation tools for admins of the site. Genre's will also be implemented to give the users more usability when using the site.
 
+Update One (Tuesday 12 March)
+System coordinators have completed the ERD and use case diagrams for the system to further aid the developers of our system. This gives them a blueprint on how to built the system and ensures that the group is building a system that works seamlessly.   
  
