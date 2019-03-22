@@ -5,4 +5,8 @@ We are currently developing a project that will allow users to review films. The
 **Update One (Tuesday 12 March)**
 
 System coordinators have completed the ERD and use case diagrams for the system to further aid the developers of our system. This gives them a blueprint on how to built the system and ensures that the group is building a system that works seamlessly.   
+
+**Update Two (Wednesday 13 March)**
+
+System coordinators have completed the first instance of the event table and detailed description and have provided them to team members 
  
