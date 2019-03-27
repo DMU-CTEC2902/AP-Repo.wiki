@@ -10,3 +10,9 @@ System coordinators have completed the ERD and use case diagrams for the system 
 
 System coordinators have completed the first instance of the event table and detailed description and have provided them to team members 
  
+**Update Three (Monday 25 March)**
+
+Three new classes were added to the system, these being Actor, Director and Film. These includes the attributes according to the documentation that had previously been made. This sets the framework for progression on the system.
+
+**Update Four (Tuesday 26 March)**
+
