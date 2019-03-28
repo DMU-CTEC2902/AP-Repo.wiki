@@ -8,7 +8,7 @@ System coordinators have completed the ERD and use case diagrams for the system 
 
 **Update Two (Wednesday 13 March)**
 
-System coordinators have completed the first instance of the event table and detailed description and have provided them to team members 
+System coordinators have completed the first instance of the event table and detailed description and have provided them to team members. 
  
 **Update Three (Monday 25 March)**
 
@@ -16,6 +16,6 @@ Three new classes were added to the system, these being Actor, Director and Film
 
 **Update Four (Tuesday 26 March)**
 
-New controllers were added to the project (Directors, Genres, Ratings and Films controllers) which will match with the Views and Models in the system. These controllers include the action methods that adds the functionality to get the relevant information. Views were also added which provide the framework to render data in a browser for the users to see. In addition to this, models were also added which will maintain the data of the application.
+New controllers were added to the project (Directors, Genres, Ratings and Films controllers) which will match with the Views and Models in the system. These controllers include the action methods that adds the functionality to the system. Views were also added which provide the framework to render data in a browser for the users to see. In addition to this, models were also added which will maintain the data of the application.
 
-In addition to this, multiple folders were added. Firstly an images folder was added to store all images that can be used for the application. A documentation folder was also implemented, this stores all documentation for the project including the diagrams and screen designs
+In addition to this, multiple folders were added. Firstly an images folder was added to store all images that can be used for the application. A documentation folder was also implemented, this stores all documentation for the project including the diagrams and screen designs.
